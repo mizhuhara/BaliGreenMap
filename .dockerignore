@@ -1,0 +1,10 @@
+.git
+.github
+node_modules
+target
+public/build
+public/hot
+bootstrap/ssr
+storage/logs/*
+.env
+*.log

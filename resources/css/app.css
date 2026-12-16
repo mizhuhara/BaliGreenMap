@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@source '../js';
+@source '../views';
+
+@source not '../../src';
+@source not '../../storage';
+@source not '../../target';
+
+@theme {
+    --font-sans:
+        'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    --color-forest-950: #0f291e;
+    --color-forest-900: #1b4332;
+    --color-forest-800: #23533f;
+    --color-forest-700: #2d6a4f;
+    --color-forest-600: #40916c;
+    --color-forest-500: #52b788;
+    --color-forest-100: #e7f3ec;
+    --color-forest-50: #f2f8f4;
+
+    --color-canvas: #f7f8f5;
+    --color-surface: #ffffff;
+    --color-line: #e2e6df;
+    --color-ink: #141e18;
+    --color-ink-muted: #4a5750;
+    --color-ink-subtle: #6e7b74;
+    --color-earth-600: #9c6644;
+    --color-earth-100: #f7ede5;
+}

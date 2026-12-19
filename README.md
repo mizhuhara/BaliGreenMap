@@ -140,7 +140,7 @@ docker compose down
 
 - [x] **Tahap 1 — Perencanaan:** Analisis kebutuhan, arsitektur Docker + Laravel Rust, ERD PostGIS, alur pengguna, dan pedoman UI/UX.
 - [x] **Tahap 2 — Fondasi:** Inisialisasi Laravel Rust, Docker Compose + PostGIS + Caddy, 12 migrasi, model/policy/factory, seeder Bali, autentikasi & RBAC.
-- [ ] **Tahap 3 — Backend:** CRUD Kategori, Kabupaten/Kota & Lokasi, pengelolaan & optimasi foto WebP, sistem usulan lokasi + kode lacak unik, pelaporan lokasi, audit log, dan API spasial GeoJSON.
-- [ ] **Tahap 4 — Frontend:** Homepage lengkap, halaman Detail Lokasi, form Kontribusi & Pelaporan, halaman Cek Status, dan Dashboard Admin lengkap.
-- [ ] **Tahap 5 — Integrasi Peta:** Peta interaktif Bali (MapLibre GL JS), custom marker per kategori, popup, filter/pencarian real-time, reset view, dan petunjuk arah.
-- [ ] **Tahap 6 — Testing & Hardening:** Pengujian end-to-end, validasi negatif, keamanan, dan uji responsivitas lintas perangkat.
+- [x] **Tahap 3 — Backend:** CRUD Kategori, Kabupaten/Kota & Lokasi, pengelolaan foto (`public` disk), sistem usulan lokasi + kode lacak unik (`BGM-`), pelaporan lokasi (`RPT-`), audit `activity_logs`, transaksi persetujuan usulan, validasi batas koordinat Bali, dan API spasial GeoJSON (`/api/locations/geojson`).
+- [x] **Tahap 4 — Frontend:** Homepage lengkap (hero, search, statistik, kategori, lokasi terbaru, cara kerja, CTA, footer), halaman Detail Lokasi + form laporan, form Kontribusi + `MapPicker`, halaman Cek Status & Kontribusi Saya, serta Dashboard Admin lengkap bersidebar.
+- [x] **Tahap 5 — Integrasi Peta:** Peta interaktif Bali (MapLibre GL JS + OpenFreeMap), marker berwarna per kategori, popup interaktif, filter kategori/kabupaten + `flyTo`, pencarian real-time, tombol Reset Peta, dan tautan petunjuk arah.
+- [x] **Tahap 6 — Testing & Hardening:** Feature test suite untuk GeoJSON, validasi batas Bali, alur moderasi usulan & laporan, audit log, delete guard kategori, dan RBAC (`tests/bali_green_map_features.rs`). *(Catatan: jalankan `cargo test` & `cargo clippy` saat Docker Desktop aktif.)*

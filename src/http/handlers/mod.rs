@@ -1,3 +1,9 @@
 pub mod admin;
+pub mod api;
 pub mod auth;
 pub mod home;
+pub mod locations;
+pub mod map;
+pub mod my_contributions;
+pub mod reports;
+pub mod submissions;
